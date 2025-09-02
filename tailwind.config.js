@@ -2,7 +2,13 @@
 module.exports = {
   content: ['./src/**/*.{js,jsx,ts,tsx}'],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        raleway: ['Raleway', 'sans-serif'],
+        Sora: ['Sora'],
+        Anton: ['Anton'],
+      },
+    },
   },
   plugins: [],
 };
